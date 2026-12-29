@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banniere-sombre.svg">
-  <img src="images/banniere-clair.svg" alt="Leuz Tech, Aladji Yero Gano. Applications web et data science." width="100%">
-</picture>
+<img src="images/banniere.svg" alt="Leuz Tech, Aladji Yero Gano. Applications web et data science." width="100%">
 
 Je suis Aladji Yero Gano. Je conçois des applications web et des solutions de data science, de l'analyse des données jusqu'à l'API et à l'interface.
 

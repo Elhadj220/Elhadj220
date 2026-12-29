@@ -27,7 +27,7 @@ Les démos sont sur un hébergement gratuit : le premier chargement peut prendre
     <td><a href="https://incub-isep.onrender.com"><img src="images/incub-isep.webp" alt="Page d'accueil d'Incub'ISEP : le parcours d'incubation" width="100%"></a></td>
     <td valign="top">
       <h3>Incub'ISEP</h3>
-      <p>Suit les projets d'un incubateur, de la candidature au bilan à six mois. Quatre rôles, brouillons rédigés par IA et validés par un humain, exports PDF et Excel. Projet d'équipe.</p>
+      <p>Suit les projets d'un incubateur, de la candidature au bilan à six mois. Quatre rôles, brouillons rédigés par IA et validés par un humain, exports PDF et Excel. Projet d'études, conçu et développé seul.</p>
       <p>Node.js, Express, SQLite, Gemini</p>
       <p><a href="https://incub-isep.onrender.com"><b>Voir la démo</b></a> (<a href="https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-#comptes-de-démonstration">comptes d'essai</a>) · <a href="https://github.com/Elhadj220/-Plateforme-de-gestion-de-l-incubateur-">Code</a></p>
     </td>

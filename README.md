@@ -4,7 +4,7 @@ Je suis Aladji Yero Gano. Je conçois des applications web et des solutions de d
 
 Je vis à Dakar / Diamniadio, au Sénégal, et je suis disponible pour un **stage**, une **alternance** ou un **emploi**.
 
-**Contact** : [elhadj12052003@gmail.com](mailto:elhadj12052003@gmail.com)
+**Contact** : [elhadji.y.gano@gmail.com](mailto:elhadji.y.gano@gmail.com)
 
 ## Projets en ligne
 

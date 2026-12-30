@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
-<title id="t">Leuz Tech, Aladji Yero Gano. Applications web et data science. Courbe ROC du projet Credit Risk, AUC 0,775.</title>
+<title id="t">Leuz Tech, Aladji Yero Gano. Data, IA et développement full-stack. Courbe ROC du projet Credit Risk, AUC 0,775.</title>
 <rect width="1200" height="360" rx="14" fill="#0e0e10"/>
 <text x="56" y="160" font-size="88" font-weight="700" letter-spacing="-2" fill="#ffffff">Leuz Tech</text>
-<text x="60" y="214" font-size="31" fill="#d9ae45">Applications web et data science</text>
+<text x="60" y="214" font-size="31" fill="#d9ae45">Data, IA et développement full-stack</text>
 <text x="60" y="262" font-size="25" fill="#b9b9bd">Aladji Yero Gano</text>
 <path d="M750 48V280H1140" fill="none" stroke="#4b4b50" stroke-width="2"/>
 <path d="M750 280L1140 48" stroke="#4b4b50" stroke-width="2" stroke-dasharray="6 7"/>

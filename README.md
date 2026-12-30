@@ -1,6 +1,6 @@
-<img src="images/banniere.svg" alt="Leuz Tech, Aladji Yero Gano. Applications web et data science." width="100%">
+<img src="images/banniere.svg" alt="Leuz Tech, Aladji Yero Gano. Data, IA et développement full-stack." width="100%">
 
-Je suis Aladji Yero Gano. Je conçois des applications web et des solutions de data science, de l'analyse des données jusqu'à l'API et à l'interface.
+Je suis Aladji Yero Gano. Je travaille en data, en IA et en développement full-stack : je mène un projet de l'analyse des données et du modèle jusqu'à l'API, à l'interface et à la mise en ligne.
 
 Je vis à Dakar / Diamniadio, au Sénégal, et je suis disponible pour un **stage**, une **alternance** ou un **emploi**.
 
@@ -49,7 +49,9 @@ Les démos sont sur un hébergement gratuit : le premier chargement peut prendre
 
 | Domaine | Outils |
 |---|---|
-| Data et IA | pandas, scikit-learn, intégration de modèles de langage |
-| Backend | Django, Django REST Framework, Node.js, Express, PostgreSQL |
-| Frontend et mobile | React, Tailwind CSS, Flutter |
-| Outils | Git, GitHub Actions, Docker, Render |
+| Data et IA | Python, pandas, scikit-learn, modèles de langage |
+| Analyse et BI | SQL, Power BI, Excel |
+| Développement web | Django, Node.js, React, Next.js, Angular, PostgreSQL, WordPress |
+| Automatisation et ERP | n8n, PowerApps, Odoo |
+| Design | Photoshop, Illustrator |
+| Outils | Git, Docker |
